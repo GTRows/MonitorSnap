@@ -82,6 +82,6 @@
     ]
   },
   "overrides": {
-    "minimatch@>=9": "^11.0.4"
+    "minimatch@>=9": "^11.0.10"
   }
 }
