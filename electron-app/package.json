@@ -1,6 +1,6 @@
 {
   "name": "monitorsnap",
-  "version": "2.6.3",
+  "version": "2.6.4",
   "description": "Save and restore monitor configurations instantly",
   "main": "dist-electron/main.js",
   "scripts": {
@@ -30,7 +30,7 @@
     "postcss": "^8.5.32",
     "tailwindcss": "^3.4.17",
     "typescript": "^5.7.0",
-    "vite": "^6.4.5",
+    "vite": "^6.4.6",
     "vitest": "^4.1.12",
     "wait-on": "^9.5.1"
   },
@@ -82,6 +82,7 @@
     ]
   },
   "overrides": {
-    "minimatch@>=9": "^11.0.10"
+    "minimatch@>=9": "^11.0.10",
+    "tar@7": "^8.1.12"
   }
 }
